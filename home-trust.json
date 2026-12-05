@@ -1,56 +1,56 @@
 {
  "AE6DC-5": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
-  "mae_fc": 1.8,
-  "n": 53,
-  "n_fc": 82,
+  "evaluatedAt": "2026-12-05T20:27:33Z",
+  "mae_fc": 1.6,
+  "n": 51,
+  "n_fc": 80,
   "ratio": 0.51,
   "trusted": false,
-  "uptime": 0.13,
-  "within": 0.15
+  "uptime": 0.12,
+  "within": 0.16
  },
  "K2MRS": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
-  "mae_fc": 3.0,
-  "n": 62,
-  "n_fc": 182,
+  "evaluatedAt": "2026-12-05T20:27:33Z",
+  "mae_fc": 3.1,
+  "n": 60,
+  "n_fc": 178,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.25,
   "within": 0.0
  },
  "K6CQU-13": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
+  "evaluatedAt": "2026-12-05T20:27:33Z",
   "mae_fc": 2.7,
-  "n": 53,
-  "n_fc": 200,
+  "n": 52,
+  "n_fc": 196,
   "ratio": 0.0,
   "trusted": false,
-  "uptime": 0.28,
+  "uptime": 0.27,
   "within": 0.0
  },
  "K6HN": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
+  "evaluatedAt": "2026-12-05T20:27:33Z",
   "mae_fc": 3.3,
   "n": 20,
-  "n_fc": 46,
+  "n_fc": 45,
   "ratio": 0.14,
   "trusted": false,
   "uptime": 0.06,
   "within": 0.1
  },
  "K6POO-1": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
+  "evaluatedAt": "2026-12-05T20:27:33Z",
   "mae_fc": 1.8,
-  "n": 72,
-  "n_fc": 196,
-  "ratio": 0.28,
+  "n": 71,
+  "n_fc": 192,
+  "ratio": 0.27,
   "trusted": false,
   "uptime": 0.27,
-  "within": 0.17
+  "within": 0.15
  },
  "KE6JJJ-1": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
+  "evaluatedAt": "2026-12-05T20:27:33Z",
   "mae_fc": 1.8,
   "n": 6,
   "n_fc": 19,
@@ -60,103 +60,103 @@
   "within": 0.33
  },
  "KF6GPE": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
+  "evaluatedAt": "2026-12-05T20:27:33Z",
   "mae_fc": 4.5,
   "n": 2,
-  "n_fc": 54,
+  "n_fc": 51,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.09,
   "within": 0.0
  },
  "KI6PPU": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
+  "evaluatedAt": "2026-12-05T20:27:33Z",
   "mae_fc": 2.1,
   "n": 38,
-  "n_fc": 197,
+  "n_fc": 193,
   "ratio": 0.17,
   "trusted": false,
   "uptime": 0.27,
   "within": 0.03
  },
  "KJ6LNH-1": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
+  "evaluatedAt": "2026-12-05T20:27:33Z",
   "mae_fc": 3.5,
   "n": 37,
-  "n_fc": 126,
+  "n_fc": 127,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.2,
   "within": 0.0
  },
  "KK6LVQ-13": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
-  "mae_fc": 4.4,
+  "evaluatedAt": "2026-12-05T20:27:33Z",
+  "mae_fc": 4.5,
   "n": 13,
-  "n_fc": 198,
-  "ratio": 0.0,
-  "trusted": false,
-  "uptime": 0.28,
-  "within": 0.0
- },
- "KO6BKP": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
-  "mae_fc": 2.1,
-  "n": 46,
-  "n_fc": 193,
-  "ratio": 0.15,
-  "trusted": false,
-  "uptime": 0.27,
-  "within": 0.04
- },
- "N6AMQ-1": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
-  "mae_fc": 3.5,
-  "n": 9,
-  "n_fc": 40,
-  "ratio": 0.24,
-  "trusted": false,
-  "uptime": 0.06,
-  "within": 0.0
- },
- "N6OIM": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
-  "mae_fc": 2.6,
-  "n": 48,
   "n_fc": 194,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.27,
   "within": 0.0
  },
+ "KO6BKP": {
+  "evaluatedAt": "2026-12-05T20:27:33Z",
+  "mae_fc": 2.2,
+  "n": 46,
+  "n_fc": 189,
+  "ratio": 0.15,
+  "trusted": false,
+  "uptime": 0.26,
+  "within": 0.04
+ },
+ "N6AMQ-1": {
+  "evaluatedAt": "2026-12-05T20:27:33Z",
+  "mae_fc": 3.9,
+  "n": 9,
+  "n_fc": 39,
+  "ratio": 0.24,
+  "trusted": false,
+  "uptime": 0.06,
+  "within": 0.0
+ },
+ "N6OIM": {
+  "evaluatedAt": "2026-12-05T20:27:33Z",
+  "mae_fc": 2.7,
+  "n": 47,
+  "n_fc": 190,
+  "ratio": 0.0,
+  "trusted": false,
+  "uptime": 0.26,
+  "within": 0.0
+ },
  "N6SPP": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
+  "evaluatedAt": "2026-12-05T20:27:33Z",
   "mae_fc": 2.6,
-  "n": 56,
-  "n_fc": 197,
+  "n": 55,
+  "n_fc": 193,
   "ratio": 0.18,
   "trusted": false,
   "uptime": 0.27,
   "within": 0.02
  },
  "W2YN-13": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
-  "mae_fc": 2.5,
+  "evaluatedAt": "2026-12-05T20:27:33Z",
+  "mae_fc": 2.8,
   "n": 13,
-  "n_fc": 72,
+  "n_fc": 68,
   "ratio": 0.18,
   "trusted": false,
   "uptime": 0.24,
   "within": 0.0
  },
  "WB6TTB": {
-  "evaluatedAt": "2026-12-05T11:52:45Z",
-  "mae_fc": 2.3,
-  "n": 67,
-  "n_fc": 176,
+  "evaluatedAt": "2026-12-05T20:27:33Z",
+  "mae_fc": 2.4,
+  "n": 66,
+  "n_fc": 172,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.24,
-  "within": 0.19
+  "within": 0.2
  }
 }
