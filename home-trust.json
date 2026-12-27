@@ -1,36 +1,36 @@
 {
  "AE6DC-5": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
-  "mae_fc": 1.6,
-  "n": 14,
-  "n_fc": 19,
-  "ratio": 0.81,
+  "evaluatedAt": "2026-12-27T22:13:52Z",
+  "mae_fc": 1.5,
+  "n": 15,
+  "n_fc": 20,
+  "ratio": 0.6,
   "trusted": false,
   "uptime": 0.03,
   "within": 0.07
  },
  "K2MRS": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
+  "evaluatedAt": "2026-12-27T22:13:52Z",
   "mae_fc": 3.3,
   "n": 22,
-  "n_fc": 66,
+  "n_fc": 67,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.09,
   "within": 0.0
  },
  "K6CQU-13": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
-  "mae_fc": 2.8,
-  "n": 20,
-  "n_fc": 70,
+  "evaluatedAt": "2026-12-27T22:13:52Z",
+  "mae_fc": 2.9,
+  "n": 21,
+  "n_fc": 71,
   "ratio": 0.26,
   "trusted": false,
   "uptime": 0.1,
   "within": 0.0
  },
  "K6HN": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
+  "evaluatedAt": "2026-12-27T22:13:52Z",
   "mae_fc": 2.2,
   "n": 1,
   "n_fc": 18,
@@ -40,17 +40,17 @@
   "within": 0.0
  },
  "K6POO-1": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
-  "mae_fc": 1.4,
+  "evaluatedAt": "2026-12-27T22:13:52Z",
+  "mae_fc": 1.5,
   "n": 23,
-  "n_fc": 69,
+  "n_fc": 70,
   "ratio": 0.29,
   "trusted": false,
   "uptime": 0.1,
   "within": 0.13
  },
  "KC1KFS-13": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
+  "evaluatedAt": "2026-12-27T22:13:52Z",
   "mae_fc": 3.1,
   "n": 1,
   "n_fc": 1,
@@ -60,7 +60,7 @@
   "within": 0.0
  },
  "KE6JJJ-1": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
+  "evaluatedAt": "2026-12-27T22:13:52Z",
   "mae_fc": 5.8,
   "n": 1,
   "n_fc": 2,
@@ -70,7 +70,7 @@
   "within": 1.0
  },
  "KF6GPE": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
+  "evaluatedAt": "2026-12-27T22:13:52Z",
   "mae_fc": 4.2,
   "n": 0,
   "n_fc": 14,
@@ -80,77 +80,87 @@
   "within": null
  },
  "KI6PPU": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
+  "evaluatedAt": "2026-12-27T22:13:52Z",
   "mae_fc": 2.4,
-  "n": 12,
-  "n_fc": 70,
-  "ratio": 0.16,
+  "n": 13,
+  "n_fc": 71,
+  "ratio": 0.15,
   "trusted": false,
   "uptime": 0.1,
   "within": 0.0
  },
  "KJ6LNH-1": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
+  "evaluatedAt": "2026-12-27T22:13:52Z",
   "mae_fc": 3.0,
-  "n": 20,
-  "n_fc": 65,
+  "n": 21,
+  "n_fc": 66,
   "ratio": 0.09,
   "trusted": false,
   "uptime": 0.09,
   "within": 0.0
  },
  "KK6LVQ-13": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
-  "mae_fc": 4.5,
+  "evaluatedAt": "2026-12-27T22:13:52Z",
+  "mae_fc": 4.3,
   "n": 4,
-  "n_fc": 69,
+  "n_fc": 70,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.1,
   "within": 0.0
  },
  "KO6BKP": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
+  "evaluatedAt": "2026-12-27T22:13:52Z",
   "mae_fc": 2.5,
   "n": 16,
-  "n_fc": 68,
+  "n_fc": 69,
   "ratio": 0.12,
   "trusted": false,
   "uptime": 0.1,
   "within": 0.0
  },
+ "KO6LBK": {
+  "evaluatedAt": "2026-12-27T22:13:52Z",
+  "mae_fc": 1.6,
+  "n": 0,
+  "n_fc": 1,
+  "ratio": null,
+  "trusted": false,
+  "uptime": 1.0,
+  "within": null
+ },
  "N6AMQ-1": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
-  "mae_fc": 3.2,
+  "evaluatedAt": "2026-12-27T22:13:52Z",
+  "mae_fc": 3.1,
   "n": 5,
-  "n_fc": 33,
+  "n_fc": 34,
   "ratio": 0.27,
   "trusted": false,
   "uptime": 0.05,
   "within": 0.0
  },
  "N6OIM": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
+  "evaluatedAt": "2026-12-27T22:13:52Z",
   "mae_fc": 3.2,
-  "n": 17,
-  "n_fc": 69,
+  "n": 18,
+  "n_fc": 70,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.1,
   "within": 0.0
  },
  "N6SPP": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
+  "evaluatedAt": "2026-12-27T22:13:52Z",
   "mae_fc": 2.6,
-  "n": 24,
-  "n_fc": 69,
+  "n": 25,
+  "n_fc": 70,
   "ratio": 0.17,
   "trusted": false,
   "uptime": 0.1,
   "within": 0.04
  },
  "W2YN-13": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
+  "evaluatedAt": "2026-12-27T22:13:52Z",
   "mae_fc": 2.4,
   "n": 1,
   "n_fc": 24,
@@ -160,10 +170,10 @@
   "within": 0.0
  },
  "WB6TTB": {
-  "evaluatedAt": "2026-12-27T18:09:26Z",
-  "mae_fc": 2.8,
-  "n": 32,
-  "n_fc": 60,
+  "evaluatedAt": "2026-12-27T22:13:52Z",
+  "mae_fc": 2.9,
+  "n": 33,
+  "n_fc": 61,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.08,
