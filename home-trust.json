@@ -1,6 +1,6 @@
 {
  "AE6DC-5": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 1.6,
   "n": 16,
   "n_fc": 22,
@@ -10,7 +10,7 @@
   "within": 0.06
  },
  "K2MRS": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 3.6,
   "n": 25,
   "n_fc": 68,
@@ -20,7 +20,7 @@
   "within": 0.0
  },
  "K6CQU-13": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 3.2,
   "n": 22,
   "n_fc": 72,
@@ -30,7 +30,7 @@
   "within": 0.0
  },
  "K6HN": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 2.1,
   "n": 1,
   "n_fc": 21,
@@ -40,17 +40,17 @@
   "within": 0.0
  },
  "K6POO-1": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 1.7,
-  "n": 24,
+  "n": 25,
   "n_fc": 71,
-  "ratio": 0.3,
+  "ratio": 0.31,
   "trusted": false,
   "uptime": 0.1,
-  "within": 0.08
+  "within": 0.12
  },
  "KC1KFS-13": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 6.6,
   "n": 2,
   "n_fc": 3,
@@ -60,7 +60,7 @@
   "within": 0.0
  },
  "KE6JJJ-1": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 5.8,
   "n": 1,
   "n_fc": 2,
@@ -70,7 +70,7 @@
   "within": 1.0
  },
  "KF6GPE": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 4.1,
   "n": 0,
   "n_fc": 11,
@@ -80,7 +80,7 @@
   "within": null
  },
  "KI6PPU": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 2.5,
   "n": 13,
   "n_fc": 72,
@@ -90,7 +90,7 @@
   "within": 0.0
  },
  "KJ6LNH-1": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 3.2,
   "n": 22,
   "n_fc": 67,
@@ -100,7 +100,7 @@
   "within": 0.0
  },
  "KK6LVQ-13": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 4.6,
   "n": 4,
   "n_fc": 71,
@@ -110,27 +110,27 @@
   "within": 0.0
  },
  "KO6BKP": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 2.7,
   "n": 18,
   "n_fc": 71,
-  "ratio": 0.12,
+  "ratio": 0.13,
   "trusted": false,
   "uptime": 0.1,
   "within": 0.0
  },
  "KO6LBK": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
-  "mae_fc": 5.1,
-  "n": 0,
-  "n_fc": 7,
-  "ratio": null,
+  "evaluatedAt": "2026-12-30T02:46:38Z",
+  "mae_fc": 5.2,
+  "n": 1,
+  "n_fc": 8,
+  "ratio": 0.33,
   "trusted": false,
   "uptime": 0.15,
-  "within": null
+  "within": 0.0
  },
  "N6AMQ-1": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 3.9,
   "n": 5,
   "n_fc": 39,
@@ -140,7 +140,7 @@
   "within": 0.0
  },
  "N6OIM": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 3.3,
   "n": 18,
   "n_fc": 71,
@@ -150,27 +150,27 @@
   "within": 0.0
  },
  "N6SPP": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 2.6,
   "n": 24,
   "n_fc": 71,
-  "ratio": 0.18,
+  "ratio": 0.21,
   "trusted": false,
   "uptime": 0.1,
   "within": 0.04
  },
  "W2YN-13": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
-  "mae_fc": 2.4,
-  "n": 1,
-  "n_fc": 24,
-  "ratio": 0.2,
+  "evaluatedAt": "2026-12-30T02:46:38Z",
+  "mae_fc": 2.5,
+  "n": 2,
+  "n_fc": 25,
+  "ratio": 0.26,
   "trusted": false,
   "uptime": 0.05,
   "within": 0.0
  },
  "WB6TTB": {
-  "evaluatedAt": "2026-12-29T21:20:52Z",
+  "evaluatedAt": "2026-12-30T02:46:38Z",
   "mae_fc": 2.9,
   "n": 33,
   "n_fc": 60,
