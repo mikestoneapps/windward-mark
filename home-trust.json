@@ -1,6 +1,6 @@
 {
  "AE6DC-5": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
+  "evaluatedAt": "2027-01-01T19:55:07Z",
   "mae_fc": 1.7,
   "n": 17,
   "n_fc": 23,
@@ -10,47 +10,47 @@
   "within": 0.12
  },
  "K2MRS": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
-  "mae_fc": 3.8,
+  "evaluatedAt": "2027-01-01T19:55:07Z",
+  "mae_fc": 3.9,
   "n": 28,
-  "n_fc": 72,
+  "n_fc": 73,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.1,
   "within": 0.0
  },
  "K6CQU-13": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
+  "evaluatedAt": "2027-01-01T19:55:07Z",
   "mae_fc": 3.2,
   "n": 23,
-  "n_fc": 76,
+  "n_fc": 77,
   "ratio": 0.26,
   "trusted": false,
   "uptime": 0.11,
   "within": 0.0
  },
  "K6HN": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
+  "evaluatedAt": "2027-01-01T19:55:07Z",
   "mae_fc": 2.2,
   "n": 1,
-  "n_fc": 23,
+  "n_fc": 24,
   "ratio": 0.15,
   "trusted": false,
   "uptime": 0.03,
   "within": 0.0
  },
  "K6POO-1": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
-  "mae_fc": 2.0,
+  "evaluatedAt": "2027-01-01T19:55:07Z",
+  "mae_fc": 1.9,
   "n": 29,
-  "n_fc": 75,
+  "n_fc": 76,
   "ratio": 0.29,
   "trusted": false,
   "uptime": 0.11,
   "within": 0.1
  },
  "KC1KFS-13": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
+  "evaluatedAt": "2027-01-01T19:55:07Z",
   "mae_fc": 6.6,
   "n": 2,
   "n_fc": 3,
@@ -60,7 +60,7 @@
   "within": 0.0
  },
  "KE6JJJ-1": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
+  "evaluatedAt": "2027-01-01T19:55:07Z",
   "mae_fc": 8.5,
   "n": 2,
   "n_fc": 3,
@@ -70,7 +70,7 @@
   "within": 0.5
  },
  "KF6GPE": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
+  "evaluatedAt": "2027-01-01T19:55:07Z",
   "mae_fc": 4.2,
   "n": 0,
   "n_fc": 12,
@@ -80,87 +80,87 @@
   "within": null
  },
  "KI6PPU": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
-  "mae_fc": 2.9,
+  "evaluatedAt": "2027-01-01T19:55:07Z",
+  "mae_fc": 2.8,
   "n": 15,
-  "n_fc": 76,
+  "n_fc": 77,
   "ratio": 0.17,
   "trusted": false,
   "uptime": 0.11,
   "within": 0.0
  },
  "KJ6LNH-1": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
+  "evaluatedAt": "2027-01-01T19:55:07Z",
   "mae_fc": 3.5,
   "n": 23,
-  "n_fc": 70,
+  "n_fc": 71,
   "ratio": 0.17,
   "trusted": false,
   "uptime": 0.1,
   "within": 0.0
  },
  "KK6LVQ-13": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
+  "evaluatedAt": "2027-01-01T19:55:07Z",
   "mae_fc": 4.7,
   "n": 4,
-  "n_fc": 75,
+  "n_fc": 76,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.11,
   "within": 0.0
  },
  "KO6BKP": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
-  "mae_fc": 2.9,
+  "evaluatedAt": "2027-01-01T19:55:07Z",
+  "mae_fc": 3.0,
   "n": 20,
-  "n_fc": 75,
+  "n_fc": 76,
   "ratio": 0.13,
   "trusted": false,
   "uptime": 0.11,
   "within": 0.0
  },
  "KO6LBK": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
-  "mae_fc": 6.4,
+  "evaluatedAt": "2027-01-01T19:55:07Z",
+  "mae_fc": 5.8,
   "n": 2,
-  "n_fc": 15,
+  "n_fc": 16,
   "ratio": 0.25,
   "trusted": false,
-  "uptime": 0.14,
+  "uptime": 0.13,
   "within": 0.0
  },
  "N6AMQ-1": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
+  "evaluatedAt": "2027-01-01T19:55:07Z",
   "mae_fc": 3.9,
   "n": 5,
-  "n_fc": 40,
+  "n_fc": 41,
   "ratio": 0.21,
   "trusted": false,
   "uptime": 0.06,
   "within": 0.0
  },
  "N6OIM": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
-  "mae_fc": 3.6,
+  "evaluatedAt": "2027-01-01T19:55:07Z",
+  "mae_fc": 3.7,
   "n": 20,
-  "n_fc": 75,
+  "n_fc": 76,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.11,
   "within": 0.0
  },
  "N6SPP": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
+  "evaluatedAt": "2027-01-01T19:55:07Z",
   "mae_fc": 2.8,
   "n": 26,
-  "n_fc": 75,
+  "n_fc": 76,
   "ratio": 0.2,
   "trusted": false,
   "uptime": 0.11,
   "within": 0.04
  },
  "W2YN-13": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
+  "evaluatedAt": "2027-01-01T19:55:07Z",
   "mae_fc": 2.7,
   "n": 2,
   "n_fc": 29,
@@ -170,10 +170,10 @@
   "within": 0.0
  },
  "WB6TTB": {
-  "evaluatedAt": "2027-01-01T09:49:14Z",
+  "evaluatedAt": "2027-01-01T19:55:07Z",
   "mae_fc": 2.9,
-  "n": 36,
-  "n_fc": 64,
+  "n": 37,
+  "n_fc": 65,
   "ratio": 0.0,
   "trusted": false,
   "uptime": 0.1,
